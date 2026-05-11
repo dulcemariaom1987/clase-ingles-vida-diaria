@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English Class — Vida Diaria 🏠</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04040f;--bg2:#07071a;--card:#0d0d24;--card2:#12122e;
+  --teal:#00ffcc;--mag:#ff00aa;--lime:#aaff00;--org:#ff6600;--purp:#7700ff;--yel:#ffee00;--blue:#00aaff;
+  --text:#dde0ff;--dim:#6a6a9a;--dimlt:#9090bb;
+  --gteal:0 0 18px rgba(0,255,204,.4);
+  --gmag:0 0 18px rgba(255,0,170,.4);
+  --glime:0 0 18px rgba(170,255,0,.4);
+  --gorg:0 0 18px rgba(255,102,0,.4);
+  --gpurp:0 0 18px rgba(119,0,255,.4);
+  --gyel:0 0 18px rgba(255,238,0,.4);
+  --gblue:0 0 18px rgba(0,170,255,.4);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:'Rajdhani',sans-serif;font-size:17px;line-height:1.75;overflow-x:hidden}
+
+/* HEADER */
+.hdr{background:linear-gradient(155deg,#04040f 0%,#0b0220 50%,#04040f 100%);border-bottom:1px solid rgba(0,255,204,.22);padding:3.5rem 2rem 2.5rem;text-align:center;position:relative;overflow:hidden}
+.hdr::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 10% 60%,rgba(0,255,204,.07) 0%,transparent 50%),radial-gradient(ellipse at 90% 40%,rgba(255,0,170,.07) 0%,transparent 50%);pointer-events:none}
+.hdr-badge{display:inline-block;background:rgba(0,255,204,.1);border:1px solid var(--teal);color:var(--teal);padding:.3rem 1.1rem;border-radius:20px;font-size:.78rem;font-family:'Orbitron',monospace;letter-spacing:2px;margin-bottom:1.2rem}
+.hdr-title{font-family:'Orbitron',monospace;font-size:clamp(1.8rem,5vw,3rem);font-weight:900;color:var(--teal);text-shadow:var(--gteal);letter-spacing:3px;margin-bottom:.5rem}
+.hdr-sub{font-size:1.1rem;color:var(--dim);margin-bottom:1.8rem}
+.hdr-pills{display:flex;justify-content:center;gap:.9rem;flex-wrap:wrap}
+.pill{display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:.32rem 1rem;border-radius:50px;font-size:.88rem}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:100;background:rgba(4,4,15,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,255,204,.12);overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav-in{display:flex;min-width:max-content;max-width:1100px;margin:0 auto}
+.nav-a{display:flex;align-items:center;gap:.4rem;padding:.9rem 1.2rem;color:var(--dim);text-decoration:none;font-family:'Orbitron',monospace;font-size:.68rem;letter-spacing:1px;border-bottom:2px solid transparent;transition:all .3s;white-space:nowrap;cursor:pointer}
+.nav-a:hover,.nav-a.on{color:var(--teal);border-bottom-color:var(--teal);background:rgba(0,255,204,.04)}
+
+/* MAIN */
+.main{max-width:1060px;margin:0 auto;padding:2.5rem 1.5rem 5rem}
+
+/* SECTIONS */
+.sec{margin-bottom:4rem;scroll-margin-top:72px}
+.sec-hdr{display:flex;align-items:center;gap:1rem;margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid rgba(255,255,255,.07)}
+.sec-ico{font-size:1.9rem}
+.sec-meta{flex:1}
+.sec-num{font-family:'Orbitron',monospace;font-size:.67rem;color:var(--dim);letter-spacing:2px;margin-bottom:.2rem}
+.sec-ttl{font-family:'Orbitron',monospace;font-size:clamp(1.2rem,3vw,1.65rem);font-weight:700}
+.sec-time{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:.28rem .85rem;border-radius:20px;font-size:.83rem;color:var(--dim)}
+.s1 .sec-ttl{color:var(--teal)}
+.s2 .sec-ttl{color:var(--lime)}
+.s3 .sec-ttl{color:var(--mag)}
+.s4 .sec-ttl{color:var(--blue)}
+.s5 .sec-ttl{color:var(--org)}
+.s6 .sec-ttl{color:var(--yel)}
+.s7 .sec-ttl{color:var(--teal)}
+
+/* CARDS & BOXES */
+.card{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:1.5rem;margin-bottom:1.5rem}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-bottom:1.5rem}
+.info-box{background:rgba(0,255,204,.04);border:1px solid rgba(0,255,204,.18);border-left:3px solid var(--teal);border-radius:8px;padding:.95rem 1.2rem;margin-bottom:1.4rem;font-size:.93rem;color:var(--dim)}
+.info-box strong{color:var(--teal)}
+.tip-box{background:rgba(255,238,0,.04);border:1px solid rgba(255,238,0,.18);border-left:3px solid var(--yel);border-radius:8px;padding:.95rem 1.2rem;margin-bottom:1.4rem;font-size:.93rem;color:var(--dim)}
+.tip-box strong{color:var(--yel)}
+.divider{height:1px;background:linear-gradient(90deg,transparent,rgba(0,255,204,.22),transparent);margin:3rem 0}
+
+/* BADGES */
+.badge{display:inline-flex;align-items:center;gap:.4rem;padding:.26rem .85rem;border-radius:20px;font-size:.77rem;font-weight:700;margin-bottom:.95rem;letter-spacing:.4px}
+.by{background:rgba(255,238,0,.12);border:1px solid var(--yel);color:var(--yel)}
+.bg{background:rgba(170,255,0,.1);border:1px solid var(--lime);color:var(--lime)}
+.bt{background:rgba(0,255,204,.1);border:1px solid var(--teal);color:var(--teal)}
+.bm{background:rgba(255,0,170,.1);border:1px solid var(--mag);color:var(--mag)}
+
+/* AUDIO BUTTON */
+.ab{background:none;border:1px solid rgba(255,255,255,.17);border-radius:8px;color:var(--text);width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:.93rem;transition:all .2s;flex-shrink:0;vertical-align:middle}
+.ab:hover{border-color:var(--teal);color:var(--teal);box-shadow:var(--gteal);transform:scale(1.08)}
+.ab.sm{width:28px;height:28px;font-size:.8rem;border-radius:6px}
+.ab.playing{border-color:var(--teal);color:var(--teal);animation:blink 1s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* TABS */
+.tabs{display:flex;gap:.45rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.tb{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:.42rem 1.05rem;cursor:pointer;font-family:'Orbitron',monospace;font-size:.68rem;letter-spacing:1px;color:var(--dim);transition:all .2s}
+.tb:hover,.tb.on{border-color:var(--lime);color:var(--lime);background:rgba(170,255,0,.07)}
+.tc{display:none}
+.tc.on{display:block}
+
+/* VOCAB GRID */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:.7rem}
+.vc{background:var(--card2);border:1px solid rgba(170,255,0,.13);border-radius:11px;padding:.7rem .95rem;display:flex;align-items:center;justify-content:space-between;gap:.5rem;transition:all .3s}
+.vc:hover{border-color:var(--lime);box-shadow:var(--glime);transform:translateY(-2px)}
+.vc-en{font-size:1rem;font-weight:700;color:#fff;display:block}
+.vc-es{font-size:.82rem;color:var(--dim);display:block}
+
+/* PHRASE CARDS */
+.pc{background:var(--card2);border:1px solid rgba(255,0,170,.17);border-radius:11px;padding:.88rem 1.1rem;margin-bottom:.62rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;transition:all .3s}
+.pc:hover{border-color:var(--mag);box-shadow:var(--gmag)}
+.pc-en{font-size:1.02rem;font-weight:600;color:var(--mag);display:block;margin-bottom:.18rem}
+.pc-es{font-size:.87rem;color:var(--dim)}
+
+/* DIALOGUE */
+.dial{background:var(--card2);border-radius:13px;overflow:hidden}
+.dl{display:flex;align-items:flex-start;gap:.9rem;padding:.9rem 1.2rem;border-bottom:1px solid rgba(255,255,255,.05);transition:background .2s}
+.dl:last-child{border-bottom:none}
+.dl:hover{background:rgba(255,255,255,.025)}
+.sp{font-family:'Orbitron',monospace;font-size:.65rem;font-weight:700;letter-spacing:1px;min-width:72px;margin-top:.28rem;padding:.2rem .45rem;border-radius:5px;text-align:center;flex-shrink:0}
+.sp-a{color:var(--mag);background:rgba(255,0,170,.1);border:1px solid rgba(255,0,170,.3)}
+.sp-b{color:var(--teal);background:rgba(0,255,204,.1);border:1px solid rgba(0,255,204,.3)}
+.sp-c{color:var(--blue);background:rgba(0,170,255,.1);border:1px solid rgba(0,170,255,.3)}
+.dl-cnt{flex:1}
+.dl-en{font-size:1rem;font-weight:600;color:#fff;display:block;margin-bottom:.18rem}
+.dl-es{font-size:.84rem;color:var(--dim)}
+.play-all{display:flex;align-items:center;gap:.6rem;background:rgba(255,0,170,.1);border:1px solid var(--mag);color:var(--mag);padding:.68rem 1.4rem;border-radius:50px;cursor:pointer;font-family:'Orbitron',monospace;font-size:.73rem;letter-spacing:1px;transition:all .3s;width:fit-content;margin-bottom:1.2rem}
+.play-all:hover{background:rgba(255,0,170,.2);box-shadow:var(--gmag);transform:translateY(-2px)}
+
+/* READING */
+.rtxt{background:var(--card2);border:1px solid rgba(0,170,255,.18);border-radius:13px;padding:1.75rem;margin-bottom:1.4rem;line-height:1.95;font-size:1rem}
+.rtxt p{margin-bottom:1.1rem}
+.rtxt p:last-child{margin-bottom:0}
+.hl{color:var(--blue)}
+
+/* QUESTION CARDS */
+.qcard{background:var(--card2);border:1px solid rgba(255,255,255,.08);border-radius:11px;padding:1.05rem;margin-bottom:.85rem}
+.qt{font-weight:600;margin-bottom:.72rem;color:#fff;font-size:.97rem}
+.qn{font-family:'Orbitron',monospace;font-size:.8rem;margin-right:.45rem}
+.qopts{display:flex;flex-direction:column;gap:.42rem}
+.qo{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);border-radius:7px;padding:.52rem 1rem;text-align:left;cursor:pointer;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.95rem;transition:all .2s}
+.qo:hover:not(:disabled){border-color:var(--blue);background:rgba(0,170,255,.06)}
+.qo.ok{border-color:var(--lime)!important;background:rgba(170,255,0,.1)!important;color:var(--lime)!important}
+.qo.no{border-color:var(--mag)!important;background:rgba(255,0,170,.1)!important;color:var(--mag)!important}
+
+/* FILL IN BLANKS */
+.wbank{display:flex;flex-wrap:wrap;gap:.52rem;margin-bottom:1.4rem;padding:.95rem;background:var(--card2);border-radius:11px;border:1px solid rgba(255,255,255,.07)}
+.wlbl{font-size:.82rem;color:var(--dim);margin-bottom:.45rem;width:100%}
+.wchip{background:rgba(255,102,0,.1);border:1px solid rgba(255,102,0,.32);color:var(--org);padding:.27rem .78rem;border-radius:20px;font-size:.87rem;font-weight:600;cursor:pointer;transition:all .2s;user-select:none}
+.wchip:hover{background:rgba(255,102,0,.2)}
+.wchip.used{opacity:.28;pointer-events:none;text-decoration:line-through}
+.fsent{background:var(--card2);border:1px solid rgba(255,102,0,.13);border-radius:11px;padding:.95rem 1.25rem;margin-bottom:.72rem;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:.98rem}
+.fn{font-family:'Orbitron',monospace;font-size:.8rem;color:var(--org);min-width:1.3rem}
+.fi{background:rgba(255,255,255,.05);border:1px solid rgba(255,102,0,.35);border-radius:7px;padding:.27rem .68rem;color:#fff;font-family:'Rajdhani',sans-serif;font-size:.96rem;min-width:110px;outline:none;transition:border-color .2s}
+.fi:focus{border-color:var(--org);box-shadow:var(--gorg)}
+.fi.ok{border-color:var(--lime)!important;background:rgba(170,255,0,.07)!important;color:var(--lime)!important}
+.fi.no{border-color:var(--mag)!important;background:rgba(255,0,170,.07)!important;color:var(--mag)!important}
+.chkbtn{border:1px solid var(--org);color:var(--org);background:rgba(255,102,0,.08);padding:.62rem 1.75rem;border-radius:50px;cursor:pointer;font-family:'Orbitron',monospace;font-size:.78rem;letter-spacing:1px;transition:all .3s;margin-top:.5rem}
+.chkbtn:hover{box-shadow:var(--gorg);transform:translateY(-2px)}
+.chkbtn.dim{border-color:var(--dim);color:var(--dim);background:none}
+.chkbtn.dim:hover{box-shadow:none;transform:none;background:rgba(255,255,255,.04)}
+.rmsg{display:inline-block;margin-left:.9rem;font-weight:700;font-size:.95rem}
+
+/* QUIZ */
+.qzcard{background:var(--card2);border:1px solid rgba(255,238,0,.13);border-radius:11px;padding:1.05rem;margin-bottom:.85rem}
+.qzq{font-weight:600;font-size:.98rem;color:#fff;margin-bottom:.78rem}
+.en-w{color:var(--yel);font-style:italic}
+.qzopts{display:flex;gap:.45rem;flex-wrap:wrap}
+.qzo{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:7px;padding:.46rem .95rem;cursor:pointer;font-family:'Rajdhani',sans-serif;font-size:.93rem;color:var(--text);transition:all .2s}
+.qzo:hover:not(:disabled){border-color:var(--yel);color:var(--yel)}
+.qzo.ok{border-color:var(--lime)!important;color:var(--lime)!important;background:rgba(170,255,0,.1)!important}
+.qzo.no{border-color:var(--mag)!important;color:var(--mag)!important;background:rgba(255,0,170,.1)!important}
+.score-box{background:rgba(255,238,0,.04);border:1px solid rgba(255,238,0,.28);border-radius:14px;padding:1.5rem;text-align:center;margin-top:1.4rem;display:none}
+.score-box.on{display:block}
+.score-n{font-family:'Orbitron',monospace;font-size:3rem;font-weight:900;color:var(--yel);text-shadow:var(--gyel)}
+
+/* HOMEWORK */
+.hwcard{background:var(--card2);border:1px solid rgba(0,255,204,.17);border-radius:15px;padding:1.4rem;margin-bottom:1.5rem}
+.hwttl{font-family:'Orbitron',monospace;font-size:.86rem;color:var(--teal);letter-spacing:1px;margin-bottom:.85rem;display:flex;align-items:center;gap:.5rem}
+.hw-note{background:rgba(255,238,0,.05);border:1px dashed rgba(255,238,0,.25);border-radius:8px;padding:.8rem 1rem;font-size:.85rem;color:var(--dim);margin-top:1rem}
+.hw-note strong{color:var(--yel)}
+
+/* HOMEWORK INPUTS */
+.hw-fi{background:rgba(255,255,255,.04);border:1px solid rgba(0,255,204,.25);border-radius:7px;padding:.32rem .72rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.95rem;min-width:130px;outline:none;transition:border-color .2s}
+.hw-fi:focus{border-color:var(--teal);box-shadow:var(--gteal)}
+.hw-txa{background:rgba(255,255,255,.04);border:1px solid rgba(0,255,204,.22);border-radius:9px;padding:.9rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.96rem;width:100%;min-height:105px;outline:none;resize:vertical;transition:border-color .2s;display:block;margin-top:.55rem}
+.hw-txa:focus{border-color:var(--teal);box-shadow:var(--gteal)}
+.hw-fsent{background:rgba(255,255,255,.03);border:1px solid rgba(0,255,204,.12);border-radius:11px;padding:.9rem 1.2rem;margin-bottom:.68rem;display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:.97rem}
+.hw-fn{font-family:'Orbitron',monospace;font-size:.78rem;color:var(--teal);min-width:1.3rem}
+.hw-wbank{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;padding:.9rem;background:rgba(255,255,255,.03);border-radius:11px;border:1px solid rgba(255,255,255,.07)}
+.hw-chip{background:rgba(0,255,204,.08);border:1px solid rgba(0,255,204,.3);color:var(--teal);padding:.26rem .76rem;border-radius:20px;font-size:.86rem;font-weight:600;cursor:default}
+
+/* GLOSARY */
+.gbox{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:.65rem}
+.gi{background:var(--bg2);border-radius:8px;padding:.52rem .78rem;font-size:.87rem}
+.gi .ge{color:var(--blue);font-weight:700}
+.gi .gs{color:var(--dim)}
+
+/* HINT */
+.hint-box{background:rgba(0,255,204,.04);border:1px dashed rgba(0,255,204,.2);border-radius:9px;padding:.88rem 1rem;margin-bottom:1rem;font-size:.88rem;color:var(--dim)}
+.hint-row{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+.hint-row em{color:var(--teal)}
+
+/* VOCAB RECALL HW */
+.vr-item{background:rgba(255,255,255,.03);border:1px solid rgba(0,255,204,.13);border-radius:11px;padding:.78rem .95rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem;margin-bottom:.6rem;flex-wrap:wrap}
+.vr-en{font-weight:700;color:#fff;font-size:1rem;min-width:130px}
+.vr-inp{background:rgba(255,255,255,.04);border:1px solid rgba(0,255,204,.25);border-radius:7px;padding:.3rem .68rem;color:var(--text);font-family:'Rajdhani',sans-serif;font-size:.93rem;flex:1;min-width:200px;outline:none;transition:border-color .2s}
+.vr-inp:focus{border-color:var(--teal)}
+
+/* MISC */
+::-webkit-scrollbar{width:6px;height:6px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:rgba(0,255,204,.25);border-radius:3px}
+::-webkit-scrollbar-thumb:hover{background:rgba(0,255,204,.48)}
+@media(max-width:600px){.hdr{padding:2rem 1rem 1.5rem}.main{padding:1.5rem 1rem 3rem}.vgrid{grid-template-columns:1fr 1fr}.sec-hdr{flex-wrap:wrap}.hdr-title{letter-spacing:1px}}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="hdr">
+  <div class="hdr-badge">🏠 ENGLISH CLASS — SESIÓN 02</div>
+  <h1 class="hdr-title">DAILY LIFE</h1>
+  <p class="hdr-sub">Vida Diaria — Rutinas, Trabajo, Trámites, Estudios y Familia</p>
+  <div class="hdr-pills">
+    <div class="pill">⏱ 60 minutos</div>
+    <div class="pill">👨‍👦 Padre &amp; Hijo</div>
+    <div class="pill">🌍 Básico — Intermedio</div>
+    <div class="pill">🔊 Audio en inglés americano</div>
+  </div>
+</header>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-in">
+    <a class="nav-a on" href="#bienvenida">👋 Bienvenida</a>
+    <a class="nav-a" href="#vocabulario">📚 Vocabulario</a>
+    <a class="nav-a" href="#listening">🎧 Listening</a>
+    <a class="nav-a" href="#reading">📖 Reading</a>
+    <a class="nav-a" href="#writing">✏️ Writing</a>
+    <a class="nav-a" href="#repaso">🔄 Repaso</a>
+    <a class="nav-a" href="#tarea">🏠 Tarea</a>
+  </div>
+</nav>
+
+<main class="main">
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 01 — BIENVENIDA
+══════════════════════════════════════════ -->
+<section class="sec s1" id="bienvenida">
+  <div class="sec-hdr">
+    <div class="sec-ico">👋</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 01</div>
+      <h2 class="sec-ttl">BIENVENIDA</h2>
+    </div>
+    <div class="sec-time">⏱ 5 min</div>
+  </div>
+
+  <div class="card">
+    <h3 style="color:var(--teal);font-family:'Orbitron',monospace;font-size:1rem;margin-bottom:1rem;">🎯 ¿Qué aprenderemos hoy?</h3>
+    <p style="margin-bottom:1.2rem">Hoy aprenderemos a hablar sobre nuestra <strong style="color:var(--teal)">vida cotidiana en inglés</strong>: la rutina de todos los días, el trabajo, los trámites, los estudios y la familia. ¡Son los temas más importantes para comunicarse en la vida real!</p>
+    <div class="grid2">
+      <div style="background:var(--card2);border-radius:12px;padding:1.2rem;border:1px solid rgba(255,238,0,.2)">
+        <div class="badge by">🟡 PARA PAPÁ — Nivel Básico</div>
+        <p style="font-size:.92rem;color:var(--dim)">Aprenderás <strong style="color:var(--text)">palabras y frases del día a día</strong> que te sirven para hablar de tu trabajo, tu familia y tus rutinas. ¡Todo en inglés simple y directo!</p>
+      </div>
+      <div style="background:var(--card2);border-radius:12px;padding:1.2rem;border:1px solid rgba(0,255,204,.2)">
+        <div class="badge bt">🔵 PARA EL HIJO — Nivel Avanzado</div>
+        <p style="font-size:.92rem;color:var(--dim)">Ampliarás vocabulario de contextos cotidianos, practicarás <strong style="color:var(--text)">expresiones más naturales</strong> y tendrás desafíos especiales en cada sección.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="info-box"><strong>💡 Recuerda:</strong> Todo el contenido tiene audio en <strong>inglés americano</strong>. Haz click en 🔊 cuantas veces necesites y repite en voz alta. ¡Esa es la clave para mejorar la pronunciación!</div>
+  <div class="tip-box"><strong>⭐ Consejo del profe:</strong> No hace falta ser perfecto. En la vida real, la gente no habla con gramática perfecta — habla con confianza. ¡Así que practica sin miedo!</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 02 — VOCABULARIO
+══════════════════════════════════════════ -->
+<section class="sec s2" id="vocabulario">
+  <div class="sec-hdr">
+    <div class="sec-ico">📚</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 02</div>
+      <h2 class="sec-ttl">VOCABULARIO ESENCIAL</h2>
+    </div>
+    <div class="sec-time">⏱ 15 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Cómo practicar:</strong> Haz click en 🔊 para escuchar la pronunciación en inglés americano. Repite cada palabra en voz alta. Luego uno dice la palabra en inglés y el otro dice qué significa. ¡Turno a turno!</div>
+
+  <div class="tabs">
+    <button class="tb on" onclick="showTab('rutinas',this)">🌅 Rutinas</button>
+    <button class="tb" onclick="showTab('trabajo',this)">💼 Trabajo</button>
+    <button class="tb" onclick="showTab('tramites',this)">🏛️ Trámites</button>
+    <button class="tb" onclick="showTab('estudios',this)">📚 Estudios</button>
+    <button class="tb" onclick="showTab('familia',this)">👨‍👩‍👧 Familia</button>
+    <button class="tb" onclick="showTab('frases',this)">💬 Frases Clave</button>
+  </div>
+
+  <!-- TAB RUTINAS -->
+  <div class="tc on" id="tc-rutinas">
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Wake up</span><span class="vc-es">despertarse</span></div><button class="ab" onclick="say('wake up')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Get up</span><span class="vc-es">levantarse</span></div><button class="ab" onclick="say('get up')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Take a shower</span><span class="vc-es">ducharse</span></div><button class="ab" onclick="say('take a shower')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Get dressed</span><span class="vc-es">vestirse</span></div><button class="ab" onclick="say('get dressed')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Have breakfast</span><span class="vc-es">desayunar</span></div><button class="ab" onclick="say('have breakfast')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Make coffee</span><span class="vc-es">hacer café</span></div><button class="ab" onclick="say('make coffee')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Go to work</span><span class="vc-es">ir al trabajo</span></div><button class="ab" onclick="say('go to work')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Come back home</span><span class="vc-es">volver a casa</span></div><button class="ab" onclick="say('come back home')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Have dinner</span><span class="vc-es">cenar</span></div><button class="ab" onclick="say('have dinner')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Go to bed</span><span class="vc-es">irse a dormir</span></div><button class="ab" onclick="say('go to bed')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Take a nap</span><span class="vc-es">tomar una siesta</span></div><button class="ab" onclick="say('take a nap')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Do the dishes</span><span class="vc-es">lavar los platos</span></div><button class="ab" onclick="say('do the dishes')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- TAB TRABAJO -->
+  <div class="tc" id="tc-trabajo">
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Job / Work</span><span class="vc-es">trabajo / empleo</span></div><button class="ab" onclick="say('job, work')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Boss</span><span class="vc-es">jefe / jefa</span></div><button class="ab" onclick="say('boss')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Coworker</span><span class="vc-es">compañero de trabajo</span></div><button class="ab" onclick="say('coworker')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Meeting</span><span class="vc-es">reunión</span></div><button class="ab" onclick="say('meeting')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Office</span><span class="vc-es">oficina</span></div><button class="ab" onclick="say('office')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Salary</span><span class="vc-es">salario</span></div><button class="ab" onclick="say('salary')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Raise</span><span class="vc-es">aumento de sueldo</span></div><button class="ab" onclick="say('raise')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Deadline</span><span class="vc-es">fecha límite</span></div><button class="ab" onclick="say('deadline')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Full-time / Part-time</span><span class="vc-es">tiempo completo / parcial</span></div><button class="ab" onclick="say('full-time, part-time')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Vacation</span><span class="vc-es">vacaciones</span></div><button class="ab" onclick="say('vacation')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Fired / Quit</span><span class="vc-es">despedido / renunciar</span></div><button class="ab" onclick="say('fired, quit')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Promotion</span><span class="vc-es">ascenso</span></div><button class="ab" onclick="say('promotion')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- TAB TRÁMITES -->
+  <div class="tc" id="tc-tramites">
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Bank</span><span class="vc-es">banco</span></div><button class="ab" onclick="say('bank')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Bill</span><span class="vc-es">factura / recibo</span></div><button class="ab" onclick="say('bill')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Appointment</span><span class="vc-es">cita</span></div><button class="ab" onclick="say('appointment')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Fill out a form</span><span class="vc-es">llenar un formulario</span></div><button class="ab" onclick="say('fill out a form')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Sign</span><span class="vc-es">firmar</span></div><button class="ab" onclick="say('sign')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Wait in line</span><span class="vc-es">hacer fila / cola</span></div><button class="ab" onclick="say('wait in line')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Document / ID</span><span class="vc-es">documento / identificación</span></div><button class="ab" onclick="say('document, I D')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Renew</span><span class="vc-es">renovar</span></div><button class="ab" onclick="say('renew')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Expired</span><span class="vc-es">vencido / expirado</span></div><button class="ab" onclick="say('expired')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Pay / Transfer</span><span class="vc-es">pagar / transferir</span></div><button class="ab" onclick="say('pay, transfer')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- TAB ESTUDIOS -->
+  <div class="tc" id="tc-estudios">
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Class / Course</span><span class="vc-es">clase / curso</span></div><button class="ab" onclick="say('class, course')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Teacher / Professor</span><span class="vc-es">maestro / profesor</span></div><button class="ab" onclick="say('teacher, professor')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Homework</span><span class="vc-es">tarea</span></div><button class="ab" onclick="say('homework')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Grade</span><span class="vc-es">calificación / nota</span></div><button class="ab" onclick="say('grade')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Exam / Test</span><span class="vc-es">examen / prueba</span></div><button class="ab" onclick="say('exam, test')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Pass / Fail</span><span class="vc-es">aprobar / reprobar</span></div><button class="ab" onclick="say('pass, fail')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Scholarship</span><span class="vc-es">beca</span></div><button class="ab" onclick="say('scholarship')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Graduate</span><span class="vc-es">graduarse</span></div><button class="ab" onclick="say('graduate')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Semester / Year</span><span class="vc-es">semestre / año escolar</span></div><button class="ab" onclick="say('semester, school year')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Degree</span><span class="vc-es">título / carrera</span></div><button class="ab" onclick="say('degree')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- TAB FAMILIA -->
+  <div class="tc" id="tc-familia">
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <div class="vgrid">
+      <div class="vc"><div><span class="vc-en">Parents</span><span class="vc-es">padres</span></div><button class="ab" onclick="say('parents')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Siblings</span><span class="vc-es">hermanos</span></div><button class="ab" onclick="say('siblings')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Grandparents</span><span class="vc-es">abuelos</span></div><button class="ab" onclick="say('grandparents')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Kids / Children</span><span class="vc-es">hijos / niños</span></div><button class="ab" onclick="say('kids, children')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Raise kids</span><span class="vc-es">criar hijos</span></div><button class="ab" onclick="say('raise kids')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Only child</span><span class="vc-es">hijo único</span></div><button class="ab" onclick="say('only child')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Married / Divorced</span><span class="vc-es">casado / divorciado</span></div><button class="ab" onclick="say('married, divorced')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Couple</span><span class="vc-es">pareja</span></div><button class="ab" onclick="say('couple')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Twins</span><span class="vc-es">gemelos</span></div><button class="ab" onclick="say('twins')">🔊</button></div>
+      <div class="vc"><div><span class="vc-en">Extended family</span><span class="vc-es">familia extendida</span></div><button class="ab" onclick="say('extended family')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- TAB FRASES CLAVE -->
+  <div class="tc" id="tc-frases">
+    <div class="badge by">🟡 Para Papá — ¡estas frases son de uso diario!</div>
+    <div class="pc"><div><span class="pc-en">"I usually wake up at 7 AM."</span><span class="pc-es">Usualmente me despierto a las 7 AM.</span></div><button class="ab" onclick="say('I usually wake up at seven AM.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"What do you do for a living?"</span><span class="pc-es">¿A qué te dedicas? / ¿En qué trabajas?</span></div><button class="ab" onclick="say('What do you do for a living?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I have a meeting at 10."</span><span class="pc-es">Tengo una reunión a las 10.</span></div><button class="ab" onclick="say('I have a meeting at ten.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I need to pay this bill."</span><span class="pc-es">Necesito pagar esta factura.</span></div><button class="ab" onclick="say('I need to pay this bill.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I have an appointment tomorrow."</span><span class="pc-es">Tengo una cita mañana.</span></div><button class="ab" onclick="say('I have an appointment tomorrow.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"My kids go to school at 8."</span><span class="pc-es">Mis hijos van a la escuela a las 8.</span></div><button class="ab" onclick="say('My kids go to school at eight.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I'm working against the deadline."</span><span class="pc-es">Estoy trabajando contra el tiempo.</span></div><button class="ab" onclick="say('I am working against the deadline.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"Can I make an appointment, please?"</span><span class="pc-es">¿Puedo hacer una cita, por favor?</span></div><button class="ab" onclick="say('Can I make an appointment, please?')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"We have family dinner every Sunday."</span><span class="pc-es">Tenemos cena familiar todos los domingos.</span></div><button class="ab" onclick="say('We have family dinner every Sunday.')">🔊</button></div>
+    <div class="pc"><div><span class="pc-en">"I'm studying for my exam."</span><span class="pc-es">Estoy estudiando para mi examen.</span></div><button class="ab" onclick="say('I am studying for my exam.')">🔊</button></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 03 — LISTENING
+══════════════════════════════════════════ -->
+<section class="sec s3" id="listening">
+  <div class="sec-hdr">
+    <div class="sec-ico">🎧</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 03</div>
+      <h2 class="sec-ttl">LISTENING</h2>
+    </div>
+    <div class="sec-time">⏱ 10 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Instrucciones:</strong> Escucha el diálogo completo con "▶ Escuchar todo" o línea por línea con 🔊. La traducción al español está debajo de cada línea para ayudarlos. Después respondan las preguntas de comprensión.</div>
+
+  <!-- DIÁLOGO CLASE -->
+  <div class="card" style="border-color:rgba(255,0,170,.2)">
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;flex-wrap:wrap;gap:.8rem">
+      <div>
+        <h3 style="font-family:'Orbitron',monospace;font-size:.92rem;color:var(--mag);margin-bottom:.3rem">💼 DIÁLOGO: En la oficina — por la mañana</h3>
+        <p style="color:var(--dim);font-size:.87rem">Situación: Dos compañeros de trabajo se encuentran antes de una reunión importante</p>
+      </div>
+      <button class="play-all" onclick="playSeq(d1)">▶ Escuchar todo</button>
+    </div>
+    <div class="dial">
+      <div class="dl"><span class="sp sp-a">TOM</span><div class="dl-cnt"><span class="dl-en">"Hey Ana! Are you ready for the meeting at 10?"</span><span class="dl-es">¡Oye Ana! ¿Estás lista para la reunión a las 10?</span></div><button class="ab" onclick="say('Hey Ana! Are you ready for the meeting at ten?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">ANA</span><div class="dl-cnt"><span class="dl-en">"Oh no! I totally forgot! Let me check my calendar."</span><span class="dl-es">¡Oh no! ¡Se me olvidó completamente! Déjame revisar mi calendario.</span></div><button class="ab" onclick="say('Oh no! I totally forgot! Let me check my calendar.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-a">TOM</span><div class="dl-cnt"><span class="dl-en">"It's about the new project. The boss wants an update."</span><span class="dl-es">Es sobre el nuevo proyecto. El jefe quiere una actualización.</span></div><button class="ab" onclick="say('It is about the new project. The boss wants an update.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">ANA</span><div class="dl-cnt"><span class="dl-en">"OK. Do you know how long it's going to be?"</span><span class="dl-es">Ok. ¿Sabes cuánto tiempo va a durar?</span></div><button class="ab" onclick="say('OK. Do you know how long it is going to be?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-a">TOM</span><div class="dl-cnt"><span class="dl-en">"Probably one hour. Maybe less."</span><span class="dl-es">Probablemente una hora. Quizás menos.</span></div><button class="ab" onclick="say('Probably one hour. Maybe less.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">ANA</span><div class="dl-cnt"><span class="dl-en">"I hope so. I have a deadline at 3 PM."</span><span class="dl-es">Espero que sí. Tengo una fecha límite a las 3 PM.</span></div><button class="ab" onclick="say('I hope so. I have a deadline at three PM.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-a">TOM</span><div class="dl-cnt"><span class="dl-en">"Same here. Coffee first?"</span><span class="dl-es">A mí también. ¿Primero un café?</span></div><button class="ab" onclick="say('Same here. Coffee first?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">ANA</span><div class="dl-cnt"><span class="dl-en">"Always! See you in the meeting room."</span><span class="dl-es">¡Siempre! Te veo en la sala de reuniones.</span></div><button class="ab" onclick="say('Always! See you in the meeting room.')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- PREGUNTAS LISTENING -->
+  <div class="card" style="border-color:rgba(255,0,170,.13)">
+    <div class="badge bg">🟢 Todos los niveles — Preguntas de comprensión</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.92rem">Basándose en el diálogo, hagan click en la respuesta correcta:</p>
+
+    <div class="qcard" id="lq1">
+      <div class="qt"><span class="qn" style="color:var(--mag)">Q1.</span>¿Dónde están Tom y Ana?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('lq1',this,false)">🏥 En el hospital</button>
+        <button class="qo" onclick="ansQ('lq1',this,true)">🏢 En el trabajo / la oficina</button>
+        <button class="qo" onclick="ansQ('lq1',this,false)">🏫 En la escuela</button>
+      </div>
+    </div>
+    <div class="qcard" id="lq2">
+      <div class="qt"><span class="qn" style="color:var(--mag)">Q2.</span>¿A qué hora es la reunión?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('lq2',this,false)">🕘 9 AM</button>
+        <button class="qo" onclick="ansQ('lq2',this,true)">🕙 10 AM</button>
+        <button class="qo" onclick="ansQ('lq2',this,false)">🕛 12 PM</button>
+      </div>
+    </div>
+    <div class="qcard" id="lq3">
+      <div class="qt"><span class="qn" style="color:var(--mag)">Q3.</span>¿Qué tiene Ana a las 3 PM?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('lq3',this,false)">📅 Una cita con el médico</button>
+        <button class="qo" onclick="ansQ('lq3',this,false)">🍽️ Un almuerzo</button>
+        <button class="qo" onclick="ansQ('lq3',this,true)">⏰ Una fecha límite (deadline)</button>
+      </div>
+    </div>
+    <div class="qcard" id="lq4">
+      <div class="qt"><span class="qn" style="color:var(--mag)">Q4.</span>¿Qué deciden hacer antes de la reunión?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('lq4',this,true)">☕ Tomar café</button>
+        <button class="qo" onclick="ansQ('lq4',this,false)">📝 Revisar el proyecto</button>
+        <button class="qo" onclick="ansQ('lq4',this,false)">📞 Llamar al jefe</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-box"><strong>🎯 Actividad en pareja:</strong> ¡Turno de actuar! El Hijo hace de Tom y Papá hace de Ana. Luego cambien. Lean el diálogo en voz alta con la mayor naturalidad posible. ¡No se rían demasiado! 😄</div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 04 — READING
+══════════════════════════════════════════ -->
+<section class="sec s4" id="reading">
+  <div class="sec-hdr">
+    <div class="sec-ico">📖</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 04</div>
+      <h2 class="sec-ttl">READING</h2>
+    </div>
+    <div class="sec-time">⏱ 10 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Instrucciones:</strong> Lean el texto en voz alta, párrafo por párrafo. Haz click en 🔊 al inicio de cada párrafo para escucharlo primero. Las palabras resaltadas son vocabulario de la clase de hoy.</div>
+  <div class="badge bg">🟢 Todos los niveles</div>
+
+  <div class="rtxt">
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem">
+      <h3 style="font-family:'Orbitron',monospace;font-size:1rem;color:var(--blue)">"A Typical Day in the García Family"</h3>
+      <button class="ab" style="border-color:rgba(0,170,255,.35)" onclick="say('A Typical Day in the Garcia Family',.85)">🔊</button>
+    </div>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(0,170,255,.28)" onclick="say('Carlos gets up at six thirty AM every weekday. He takes a quick shower, makes coffee, and has breakfast with his family. His daughter Sofia is sixteen years old and goes to school at seven thirty. His son Daniel is only eight and needs help getting ready.',.83)">🔊</button>
+      Carlos <span class="hl">gets up</span> at 6:30 AM every weekday. He takes a quick shower, <span class="hl">makes coffee</span>, and <span class="hl">has breakfast</span> with his family. His daughter Sofia is 16 years old and <span class="hl">goes to school</span> at 7:30. His son Daniel is only 8 and needs help getting ready.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(0,170,255,.28)" onclick="say('Carlos works full-time at an insurance company downtown. He usually has a morning meeting at nine AM, answers emails, and works on reports in the afternoon. His boss is strict about deadlines, so Carlos never leaves work unfinished. He tries to be home by six thirty PM for dinner.',.83)">🔊</button>
+      Carlos <span class="hl">works full-time</span> at an insurance company downtown. He usually has a morning <span class="hl">meeting</span> at 9 AM, answers emails, and works on reports in the afternoon. His <span class="hl">boss</span> is strict about <span class="hl">deadlines</span>, so Carlos never leaves work unfinished. He tries to be home by 6:30 PM for <span class="hl">dinner</span>.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(0,170,255,.28)" onclick="say('Sofia studies hard. She has homework almost every night and an exam every two weeks. She is a great student. She wants to graduate with honors and get a scholarship for college.',.83)">🔊</button>
+      Sofia studies hard. She has <span class="hl">homework</span> almost every night and an <span class="hl">exam</span> every two weeks. She's a great student — she wants to <span class="hl">graduate</span> with honors and get a <span class="hl">scholarship</span> for college.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(0,170,255,.28)" onclick="say('On Saturdays, the family runs errands together. They go to the bank, pay bills, and sometimes visit the doctor. It can be a lot, but they do it as a team. In the evening, they order food, watch a movie, and relax.',.83)">🔊</button>
+      On Saturdays, the family runs <span class="hl">errands</span> together. They go to the <span class="hl">bank</span>, <span class="hl">pay bills</span>, and sometimes visit the doctor. It can be a lot, but they do it as a team. In the evening, they order food, watch a movie, and relax.
+    </p>
+    <p>
+      <button class="ab" style="float:left;margin-right:.8rem;border-color:rgba(0,170,255,.28)" onclick="say('Family time is the best time, Carlos always says. And his kids totally agree!',.83)">🔊</button>
+      <em style="color:var(--blue)">"Family time is the best time,"</em> Carlos always says. And his kids totally agree!
+    </p>
+  </div>
+
+  <!-- GLOSARIO -->
+  <div class="card" style="border-color:rgba(0,170,255,.13)">
+    <div class="badge by">🟡 Para Papá — Glosario rápido del texto</div>
+    <div class="gbox">
+      <div class="gi"><span class="ge">gets up</span> <span class="gs">→ se levanta</span><br><button class="ab sm" style="margin-top:.35rem;width:100%;justify-content:center" onclick="say('gets up')">🔊</button></div>
+      <div class="gi"><span class="ge">full-time</span> <span class="gs">→ tiempo completo</span><br><button class="ab sm" style="margin-top:.35rem;width:100%;justify-content:center" onclick="say('full-time')">🔊</button></div>
+      <div class="gi"><span class="ge">strict</span> <span class="gs">→ estricto</span><br><button class="ab sm" style="margin-top:.35rem;width:100%;justify-content:center" onclick="say('strict')">🔊</button></div>
+      <div class="gi"><span class="ge">unfinished</span> <span class="gs">→ sin terminar</span><br><button class="ab sm" style="margin-top:.35rem;width:100%;justify-content:center" onclick="say('unfinished')">🔊</button></div>
+      <div class="gi"><span class="ge">graduate</span> <span class="gs">→ graduarse</span><br><button class="ab sm" style="margin-top:.35rem;width:100%;justify-content:center" onclick="say('graduate')">🔊</button></div>
+      <div class="gi"><span class="ge">errands</span> <span class="gs">→ diligencias / trámites</span><br><button class="ab sm" style="margin-top:.35rem;width:100%;justify-content:center" onclick="say('errands')">🔊</button></div>
+    </div>
+  </div>
+
+  <!-- PREGUNTAS READING -->
+  <div class="card" style="border-color:rgba(0,170,255,.13)">
+    <div class="badge bg">🟢 Todos los niveles — Comprensión de lectura</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.92rem">Seleccionen la respuesta correcta:</p>
+    <div class="qcard" id="rq1">
+      <div class="qt"><span class="qn" style="color:var(--blue)">Q1.</span>¿A qué hora se levanta Carlos?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('rq1',this,false)">🕕 5:00 AM</button>
+        <button class="qo" onclick="ansQ('rq1',this,true)">🕡 6:30 AM</button>
+        <button class="qo" onclick="ansQ('rq1',this,false)">🕖 7:00 AM</button>
+      </div>
+    </div>
+    <div class="qcard" id="rq2">
+      <div class="qt"><span class="qn" style="color:var(--blue)">Q2.</span>¿Dónde trabaja Carlos?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('rq2',this,false)">🏥 En un hospital</button>
+        <button class="qo" onclick="ansQ('rq2',this,false)">🏫 En una escuela</button>
+        <button class="qo" onclick="ansQ('rq2',this,true)">🏢 En una compañía de seguros</button>
+      </div>
+    </div>
+    <div class="qcard" id="rq3">
+      <div class="qt"><span class="qn" style="color:var(--blue)">Q3.</span>¿Qué quiere lograr Sofia en el futuro?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('rq3',this,false)">💼 Conseguir trabajo rápido</button>
+        <button class="qo" onclick="ansQ('rq3',this,true)">🎓 Graduarse con honores y obtener una beca</button>
+        <button class="qo" onclick="ansQ('rq3',this,false)">✈️ Viajar por el mundo</button>
+      </div>
+    </div>
+    <div class="qcard" id="rq4">
+      <div class="qt"><span class="qn" style="color:var(--blue)">Q4.</span>¿Qué hace la familia los sábados?</div>
+      <div class="qopts">
+        <button class="qo" onclick="ansQ('rq4',this,false)">⚽ Practican deportes</button>
+        <button class="qo" onclick="ansQ('rq4',this,false)">🎭 Van al teatro</button>
+        <button class="qo" onclick="ansQ('rq4',this,true)">🏦 Hacen trámites juntos (banco, pagar facturas, médico)</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" style="border-color:rgba(0,255,204,.18)">
+    <div class="badge bt">🔵 Desafío para el Hijo</div>
+    <p style="color:var(--dim);font-size:.92rem">Cuéntale a tu papá en español lo que pasó en el texto. Luego, conversen: <strong style="color:#fff">¿En qué se parece o se diferencia la rutina de la familia García a la de ustedes?</strong> Usen el vocabulario de hoy para describirlo.</p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 05 — WRITING
+══════════════════════════════════════════ -->
+<section class="sec s5" id="writing">
+  <div class="sec-hdr">
+    <div class="sec-ico">✏️</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 05</div>
+      <h2 class="sec-ttl">WRITING</h2>
+    </div>
+    <div class="sec-time">⏱ 10 min</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Instrucciones:</strong> Completen los espacios en blanco con la palabra correcta del banco de palabras. Hagan click en 🔊 de cada oración para escucharla completa. Luego presionen "Verificar" para ver sus resultados.</div>
+  <div class="badge bg">🟢 Todos los niveles</div>
+
+  <div class="wbank" id="wb1">
+    <div class="wlbl">📦 Banco de palabras — haz click en una para escribirla automáticamente en el espacio vacío:</div>
+    <span class="wchip" onclick="useChip(this,'gets up')">gets up</span>
+    <span class="wchip" onclick="useChip(this,'meeting')">meeting</span>
+    <span class="wchip" onclick="useChip(this,'goes to school')">goes to school</span>
+    <span class="wchip" onclick="useChip(this,'works')">works</span>
+    <span class="wchip" onclick="useChip(this,'homework')">homework</span>
+    <span class="wchip" onclick="useChip(this,'errands')">errands</span>
+  </div>
+
+  <div class="fsent"><span class="fn">1.</span><span>Carlos</span><input class="fi" id="w1" data-ans="gets up" placeholder="..."><span>at 6:30 AM every weekday.</span><button class="ab" onclick="say('Carlos gets up at six thirty AM every weekday.')">🔊</button></div>
+  <div class="fsent"><span class="fn">2.</span><span>Sofia</span><input class="fi" id="w2" data-ans="goes to school" placeholder="..." style="min-width:135px"><span>at 7:30 AM.</span><button class="ab" onclick="say('Sofia goes to school at seven thirty AM.')">🔊</button></div>
+  <div class="fsent"><span class="fn">3.</span><span>Carlos</span><input class="fi" id="w3" data-ans="works" placeholder="..."><span>at an insurance company.</span><button class="ab" onclick="say('Carlos works at an insurance company.')">🔊</button></div>
+  <div class="fsent"><span class="fn">4.</span><span>He has a morning</span><input class="fi" id="w4" data-ans="meeting" placeholder="..."><span>at 9 AM.</span><button class="ab" onclick="say('He has a morning meeting at nine AM.')">🔊</button></div>
+  <div class="fsent"><span class="fn">5.</span><span>Sofia has</span><input class="fi" id="w5" data-ans="homework" placeholder="..."><span>almost every night.</span><button class="ab" onclick="say('Sofia has homework almost every night.')">🔊</button></div>
+  <div class="fsent"><span class="fn">6.</span><span>On Saturdays, they run</span><input class="fi" id="w6" data-ans="errands" placeholder="..."><span>together.</span><button class="ab" onclick="say('On Saturdays, they run errands together.')">🔊</button></div>
+
+  <div style="display:flex;align-items:center;gap:1rem;margin-top:.8rem;flex-wrap:wrap">
+    <button class="chkbtn" onclick="checkFill(['w1','w2','w3','w4','w5','w6'],'r1')">✔ Verificar respuestas</button>
+    <button class="chkbtn dim" onclick="resetFill(['w1','w2','w3','w4','w5','w6'],'wb1','r1')">↺ Reiniciar</button>
+    <span class="rmsg" id="r1"></span>
+  </div>
+
+  <div class="card" style="margin-top:2rem;border-color:rgba(0,255,204,.18)">
+    <div class="badge bt">🔵 Desafío para el Hijo</div>
+    <p style="color:var(--dim);margin-bottom:1rem;font-size:.92rem">Escribe 4 oraciones en inglés describiendo la rutina de un día típico tuyo. Usa al menos 5 palabras del vocabulario de hoy. Léelas en voz alta para tu papá después.</p>
+    <textarea class="hw-txa" placeholder="Write your sentences here...&#10;Example: I usually wake up at 7 AM. Then I..."></textarea>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 06 — REPASO
+══════════════════════════════════════════ -->
+<section class="sec s6" id="repaso">
+  <div class="sec-hdr">
+    <div class="sec-ico">🔄</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 06</div>
+      <h2 class="sec-ttl">REPASO RÁPIDO</h2>
+    </div>
+    <div class="sec-time">⏱ 5 min</div>
+  </div>
+
+  <div class="info-box"><strong>🎯 Mini Quiz:</strong> ¡Momento de la verdad! Respondan cada uno por separado sin ayudarse. Luego comparen. ¿Quién recuerda más? 😄</div>
+
+  <div class="qzcard" id="qq1">
+    <div class="qzq">¿Qué significa <span class="en-w">"deadline"</span>? <button class="ab sm" style="margin-left:.5rem" onclick="say('deadline')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq1',this,false)">Vacaciones</button>
+      <button class="qzo" onclick="ansQZ('qq1',this,true)">Fecha límite</button>
+      <button class="qzo" onclick="ansQZ('qq1',this,false)">Reunión</button>
+      <button class="qzo" onclick="ansQZ('qq1',this,false)">Salario</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq2">
+    <div class="qzq">¿Cómo se dice "hacer fila" en inglés? <button class="ab sm" style="margin-left:.5rem" onclick="say('wait in line')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq2',this,false)">Fill out a form</button>
+      <button class="qzo" onclick="ansQZ('qq2',this,false)">Sign the document</button>
+      <button class="qzo" onclick="ansQZ('qq2',this,true)">Wait in line</button>
+      <button class="qzo" onclick="ansQZ('qq2',this,false)">Renew the ID</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq3">
+    <div class="qzq">¿Qué significa <span class="en-w">"raise"</span> en el contexto del trabajo? <button class="ab sm" style="margin-left:.5rem" onclick="say('raise')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq3',this,false)">Renunciar</button>
+      <button class="qzo" onclick="ansQZ('qq3',this,false)">Jefe</button>
+      <button class="qzo" onclick="ansQZ('qq3',this,true)">Aumento de sueldo</button>
+      <button class="qzo" onclick="ansQZ('qq3',this,false)">Fecha límite</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq4">
+    <div class="qzq">¿Cómo preguntas "¿A qué te dedicas?"</div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq4',this,true)">"What do you do for a living?"</button>
+      <button class="qzo" onclick="ansQZ('qq4',this,false)">"Where do you work?"</button>
+      <button class="qzo" onclick="ansQZ('qq4',this,false)">"How much do you earn?"</button>
+      <button class="qzo" onclick="ansQZ('qq4',this,false)">"Do you have a boss?"</button>
+    </div>
+  </div>
+
+  <div class="qzcard" id="qq5">
+    <div class="qzq">¿Qué significa <span class="en-w">"siblings"</span>? <button class="ab sm" style="margin-left:.5rem" onclick="say('siblings')">🔊</button></div>
+    <div class="qzopts">
+      <button class="qzo" onclick="ansQZ('qq5',this,false)">Padres</button>
+      <button class="qzo" onclick="ansQZ('qq5',this,false)">Abuelos</button>
+      <button class="qzo" onclick="ansQZ('qq5',this,false)">Pareja</button>
+      <button class="qzo" onclick="ansQZ('qq5',this,true)">Hermanos</button>
+    </div>
+  </div>
+
+  <button class="chkbtn" style="border-color:var(--yel);color:var(--yel);background:rgba(255,238,0,.06);margin-top:.5rem" onclick="showScore()">🏆 Ver mi puntaje</button>
+
+  <div class="score-box" id="sbox">
+    <div style="font-family:'Orbitron',monospace;font-size:.76rem;color:var(--dim);letter-spacing:1px;margin-bottom:.5rem">PUNTAJE FINAL</div>
+    <div class="score-n" id="snum">0/5</div>
+    <div style="margin-top:.8rem;font-size:1rem;color:var(--dim)" id="smsg"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SECCIÓN 07 — TAREA
+══════════════════════════════════════════ -->
+<section class="sec s7" id="tarea">
+  <div class="sec-hdr">
+    <div class="sec-ico">🏠</div>
+    <div class="sec-meta">
+      <div class="sec-num">SECCIÓN 07</div>
+      <h2 class="sec-ttl">TAREA — PARA CASA</h2>
+    </div>
+    <div class="sec-time">📋 Esta semana</div>
+  </div>
+
+  <div class="info-box"><strong>📌 Todo está aquí:</strong> No necesitan buscar nada externo. Escuchen el audio 🔊, completen cada ejercicio en los espacios disponibles y traigan sus respuestas a la próxima clase para revisarlas juntos. ¡Inténtenlo primero solos!</div>
+
+  <!-- ─── TAREA 1: VOCAB RECALL ─── -->
+  <div class="hwcard">
+    <div class="hwttl">📚 TAREA 1 — Recuerda el vocabulario</div>
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.92rem">Escucha cada palabra con 🔊 y escribe su significado en español sin mirar la clase. ¡De memoria! Trae tus respuestas a la próxima clase.</p>
+
+    <div class="vr-item">
+      <span class="vr-en">Full-time <button class="ab sm" onclick="say('full-time')">🔊</button></span>
+      <input class="vr-inp" placeholder="¿Qué significa en español?">
+    </div>
+    <div class="vr-item">
+      <span class="vr-en">Scholarship <button class="ab sm" onclick="say('scholarship')">🔊</button></span>
+      <input class="vr-inp" placeholder="¿Qué significa en español?">
+    </div>
+    <div class="vr-item">
+      <span class="vr-en">Raise <button class="ab sm" onclick="say('raise')">🔊</button></span>
+      <input class="vr-inp" placeholder="¿Qué significa en español?">
+    </div>
+    <div class="vr-item">
+      <span class="vr-en">Bill <button class="ab sm" onclick="say('bill')">🔊</button></span>
+      <input class="vr-inp" placeholder="¿Qué significa en español?">
+    </div>
+    <div class="vr-item">
+      <span class="vr-en">Siblings <button class="ab sm" onclick="say('siblings')">🔊</button></span>
+      <input class="vr-inp" placeholder="¿Qué significa en español?">
+    </div>
+    <div class="vr-item">
+      <span class="vr-en">Deadline <button class="ab sm" onclick="say('deadline')">🔊</button></span>
+      <input class="vr-inp" placeholder="¿Qué significa en español?">
+    </div>
+    <div class="hw-note"><strong>📌 Nota:</strong> Las respuestas se revisarán en la próxima clase. ¡No hagas trampa y primero intenta de memoria! 😄</div>
+  </div>
+
+  <!-- ─── TAREA 2: LISTENING NUEVO ─── -->
+  <div class="hwcard">
+    <div class="hwttl">🎧 TAREA 2 — Listening: Pidiendo una cita médica</div>
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.92rem">Escucha este nuevo diálogo. Luego responde las preguntas en los espacios de texto. Trae tus respuestas a la próxima clase.</p>
+
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.2rem;flex-wrap:wrap">
+      <p style="color:var(--dim);font-size:.87rem">Situación: Un paciente llama para pedir una cita médica</p>
+      <button class="play-all" onclick="playSeq(d2)">▶ Escuchar todo</button>
+    </div>
+    <div class="dial" style="margin-bottom:1.3rem">
+      <div class="dl"><span class="sp sp-c">RECEP.</span><div class="dl-cnt"><span class="dl-en">"Good morning, City Medical Center. How can I help you?"</span><span class="dl-es">Buenos días, Centro Médico de la Ciudad. ¿En qué le puedo ayudar?</span></div><button class="ab" onclick="say('Good morning, City Medical Center. How can I help you?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">PATIENT</span><div class="dl-cnt"><span class="dl-en">"Hi! I'd like to make an appointment with Dr. Johnson, please."</span><span class="dl-es">¡Hola! Me gustaría hacer una cita con el Dr. Johnson, por favor.</span></div><button class="ab" onclick="say('Hi! I would like to make an appointment with Doctor Johnson, please.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-c">RECEP.</span><div class="dl-cnt"><span class="dl-en">"Of course. What's your name?"</span><span class="dl-es">Por supuesto. ¿Cómo se llama?</span></div><button class="ab" onclick="say('Of course. What is your name?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">PATIENT</span><div class="dl-cnt"><span class="dl-en">"My name is Roberto Salas."</span><span class="dl-es">Mi nombre es Roberto Salas.</span></div><button class="ab" onclick="say('My name is Roberto Salas.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-c">RECEP.</span><div class="dl-cnt"><span class="dl-en">"And what's the issue, Mr. Salas?"</span><span class="dl-es">¿Y cuál es el problema, Sr. Salas?</span></div><button class="ab" onclick="say('And what is the issue, Mister Salas?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">PATIENT</span><div class="dl-cnt"><span class="dl-en">"I have a bad headache and I feel very tired."</span><span class="dl-es">Tengo un fuerte dolor de cabeza y me siento muy cansado.</span></div><button class="ab" onclick="say('I have a bad headache and I feel very tired.')">🔊</button></div>
+      <div class="dl"><span class="sp sp-c">RECEP.</span><div class="dl-cnt"><span class="dl-en">"OK. We have an opening on Thursday at 2 PM. Does that work for you?"</span><span class="dl-es">De acuerdo. Tenemos un espacio disponible el jueves a las 2 PM. ¿Le funciona?</span></div><button class="ab" onclick="say('OK. We have an opening on Thursday at two PM. Does that work for you?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">PATIENT</span><div class="dl-cnt"><span class="dl-en">"Yes, perfect! Do I need to bring any documents?"</span><span class="dl-es">¡Sí, perfecto! ¿Necesito traer algún documento?</span></div><button class="ab" onclick="say('Yes, perfect! Do I need to bring any documents?')">🔊</button></div>
+      <div class="dl"><span class="sp sp-c">RECEP.</span><div class="dl-cnt"><span class="dl-en">"Just your ID. See you Thursday!"</span><span class="dl-es">Solo su identificación. ¡Hasta el jueves!</span></div><button class="ab" onclick="say('Just your I D. See you Thursday!')">🔊</button></div>
+      <div class="dl"><span class="sp sp-b">PATIENT</span><div class="dl-cnt"><span class="dl-en">"Thank you so much. Goodbye!"</span><span class="dl-es">Muchas gracias. ¡Adiós!</span></div><button class="ab" onclick="say('Thank you so much. Goodbye!')">🔊</button></div>
+    </div>
+
+    <p style="color:var(--dimlt);font-size:.9rem;margin-bottom:1rem;font-weight:600">Responde las preguntas en español o inglés — ¡tú decides!</p>
+
+    <div style="margin-bottom:.9rem">
+      <label style="display:block;font-size:.88rem;color:var(--dim);margin-bottom:.35rem"><strong style="color:var(--teal)">Q1.</strong> ¿A quién llama el paciente para pedir la cita? <button class="ab sm" style="margin-left:.4rem" onclick="say('Good morning, City Medical Center. How can I help you?')">🔊</button></label>
+      <textarea class="hw-txa" style="min-height:62px" placeholder="Escribe tu respuesta aquí..."></textarea>
+    </div>
+    <div style="margin-bottom:.9rem">
+      <label style="display:block;font-size:.88rem;color:var(--dim);margin-bottom:.35rem"><strong style="color:var(--teal)">Q2.</strong> ¿Cómo se llama el paciente?</label>
+      <textarea class="hw-txa" style="min-height:62px" placeholder="Escribe tu respuesta aquí..."></textarea>
+    </div>
+    <div style="margin-bottom:.9rem">
+      <label style="display:block;font-size:.88rem;color:var(--dim);margin-bottom:.35rem"><strong style="color:var(--teal)">Q3.</strong> ¿Qué síntomas tiene el paciente? <button class="ab sm" style="margin-left:.4rem" onclick="say('I have a bad headache and I feel very tired.')">🔊</button></label>
+      <textarea class="hw-txa" style="min-height:62px" placeholder="Escribe tu respuesta aquí..."></textarea>
+    </div>
+    <div style="margin-bottom:.9rem">
+      <label style="display:block;font-size:.88rem;color:var(--dim);margin-bottom:.35rem"><strong style="color:var(--teal)">Q4.</strong> ¿Cuándo es la cita y a qué hora? <button class="ab sm" style="margin-left:.4rem" onclick="say('We have an opening on Thursday at two PM.')">🔊</button></label>
+      <textarea class="hw-txa" style="min-height:62px" placeholder="Escribe tu respuesta aquí..."></textarea>
+    </div>
+    <div style="margin-bottom:.3rem">
+      <label style="display:block;font-size:.88rem;color:var(--dim);margin-bottom:.35rem"><strong style="color:var(--teal)">Q5.</strong> ¿Qué debe traer el paciente a la cita?</label>
+      <textarea class="hw-txa" style="min-height:62px" placeholder="Escribe tu respuesta aquí..."></textarea>
+    </div>
+    <div class="hw-note"><strong>📌 Nota:</strong> Revisaremos estas respuestas juntos en la próxima clase.</div>
+  </div>
+
+  <!-- ─── TAREA 3: FILL IN THE BLANK ─── -->
+  <div class="hwcard">
+    <div class="hwttl">✏️ TAREA 3 — Completa las oraciones</div>
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1.2rem;font-size:.92rem">Completa cada espacio con la palabra correcta del banco. Escucha cada oración con 🔊 después de completarla. ¡Sin verificar aquí — trae tus respuestas a la siguiente clase!</p>
+
+    <div class="hw-wbank">
+      <div class="wlbl">📦 Banco de palabras:</div>
+      <span class="hw-chip">wake up</span>
+      <span class="hw-chip">coworker</span>
+      <span class="hw-chip">grade</span>
+      <span class="hw-chip">bill</span>
+      <span class="hw-chip">deadline</span>
+      <span class="hw-chip">salary</span>
+    </div>
+
+    <div class="hw-fsent"><span class="hw-fn">1.</span><span>I always</span><input class="hw-fi" id="h1" placeholder="..."><span>early on weekdays.</span><button class="ab" onclick="say('I always wake up early on weekdays.')">🔊</button></div>
+    <div class="hw-fsent"><span class="hw-fn">2.</span><span>My</span><input class="hw-fi" id="h2" placeholder="..."><span>helped me finish the project on time.</span><button class="ab" onclick="say('My coworker helped me finish the project on time.')">🔊</button></div>
+    <div class="hw-fsent"><span class="hw-fn">3.</span><span>Sofia got a great</span><input class="hw-fi" id="h3" placeholder="..."><span>on her math test.</span><button class="ab" onclick="say('Sofia got a great grade on her math test.')">🔊</button></div>
+    <div class="hw-fsent"><span class="hw-fn">4.</span><span>I need to pay this</span><input class="hw-fi" id="h4" placeholder="..."><span>before Friday.</span><button class="ab" onclick="say('I need to pay this bill before Friday.')">🔊</button></div>
+    <div class="hw-fsent"><span class="hw-fn">5.</span><span>The</span><input class="hw-fi" id="h5" placeholder="..."><span>for my report is tomorrow.</span><button class="ab" onclick="say('The deadline for my report is tomorrow.')">🔊</button></div>
+    <div class="hw-fsent"><span class="hw-fn">6.</span><span>He asked his boss for a</span><input class="hw-fi" id="h6" placeholder="..."><span>raise.</span><button class="ab" onclick="say('He asked his boss for a salary raise.')">🔊</button></div>
+
+    <div class="hw-note"><strong>📌 Importante:</strong> No hay botón de "verificar" en la tarea — trae tus respuestas a la próxima clase para revisarlas juntos con el profe. ¡Inténtalo sin ayuda!</div>
+  </div>
+
+  <!-- ─── TAREA 4: WRITING CREATIVO ─── -->
+  <div class="hwcard">
+    <div class="hwttl">🌟 TAREA 4 — Mi día típico en inglés</div>
+    <div class="badge bg">🟢 Todos los niveles</div>
+    <p style="color:var(--dim);margin-bottom:1rem;font-size:.92rem">Escribe <strong style="color:#fff">5 oraciones en inglés</strong> describiendo cómo es un día típico tuyo. Usa la guía de abajo si necesitas ayuda. Luego léelas en voz alta.</p>
+
+    <div class="hint-box">
+      <p style="font-size:.87rem;font-weight:600;color:var(--teal);margin-bottom:.7rem">📝 Guía — frases de inicio (con audio):</p>
+      <div class="hint-row"><button class="ab sm" onclick="say('I usually wake up at...')">🔊</button><span>"I usually <em>wake up</em> at..." <span style="color:var(--dim)">(+ hora)</span></span></div>
+      <div class="hint-row"><button class="ab sm" onclick="say('Then I go to work slash school at...')">🔊</button><span>"Then I <em>go to work / school</em> at..." <span style="color:var(--dim)">(+ hora)</span></span></div>
+      <div class="hint-row"><button class="ab sm" onclick="say('In the afternoon, I...')">🔊</button><span>"In the afternoon, I..." <span style="color:var(--dim)">(+ actividad)</span></span></div>
+      <div class="hint-row"><button class="ab sm" onclick="say('My family...')">🔊</button><span>"My family..." <span style="color:var(--dim)">(+ lo que hacen juntos)</span></span></div>
+      <div class="hint-row"><button class="ab sm" onclick="say('At night, I go to bed at...')">🔊</button><span>"At night, I <em>go to bed</em> at..." <span style="color:var(--dim)">(+ hora)</span></span></div>
+    </div>
+
+    <textarea class="hw-txa" style="min-height:150px" placeholder="Escribe aquí tus 5 oraciones en inglés...&#10;&#10;1.&#10;2.&#10;3.&#10;4.&#10;5."></textarea>
+    <div class="hw-note"><strong>📌 Tip:</strong> Puedes escribirlas en casa, imprimirlas o guardar esta página. Las leerás en voz alta en la próxima clase. ¡El profe estará escuchando! 😄</div>
+  </div>
+
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer style="background:var(--card);border-top:1px solid rgba(255,255,255,.07);padding:2rem;text-align:center;color:var(--dim);font-size:.9rem">
+  <p style="font-family:'Orbitron',monospace;font-size:.78rem;color:var(--teal);margin-bottom:.6rem">🏠 ENGLISH CLASS — VIDA DIARIA · SESIÓN 02</p>
+  <p>¡Excelente trabajo hoy! Recuerden: practicar un poco <strong style="color:var(--text)">todos los días</strong> vale más que estudiar mucho un solo día. ¡Hasta la próxima!</p>
+</footer>
+
+<script>
+/* ─── AMERICAN ENGLISH SPEECH ─── */
+let cachedVoice=null;
+function getAmericanVoice(){
+  if(cachedVoice)return cachedVoice;
+  const vs=window.speechSynthesis.getVoices();
+  cachedVoice=vs.find(v=>v.lang==='en-US'&&(v.name.includes('Samantha')||v.name.includes('Karen')||v.name.includes('Alex')))
+    ||vs.find(v=>v.lang==='en-US')
+    ||vs.find(v=>v.lang.startsWith('en-'))
+    ||vs[0];
+  return cachedVoice;
+}
+function say(txt,rate=.9){
+  window.speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(txt);
+  u.lang='en-US';
+  u.rate=rate;
+  u.pitch=1;
+  const v=getAmericanVoice();
+  if(v)u.voice=v;
+  window.speechSynthesis.speak(u);
+}
+if(speechSynthesis.onvoiceschanged!==undefined)
+  speechSynthesis.onvoiceschanged=()=>{cachedVoice=null;};
+
+/* ─── DIALOGUE DATA ─── */
+const d1=[
+  'Hey Ana! Are you ready for the meeting at ten?',
+  'Oh no! I totally forgot! Let me check my calendar.',
+  'It is about the new project. The boss wants an update.',
+  'OK. Do you know how long it is going to be?',
+  'Probably one hour. Maybe less.',
+  'I hope so. I have a deadline at three PM.',
+  'Same here. Coffee first?',
+  'Always! See you in the meeting room.'
+];
+const d2=[
+  'Good morning, City Medical Center. How can I help you?',
+  'Hi! I would like to make an appointment with Doctor Johnson, please.',
+  'Of course. What is your name?',
+  'My name is Roberto Salas.',
+  'And what is the issue, Mister Salas?',
+  'I have a bad headache and I feel very tired.',
+  'OK. We have an opening on Thursday at two PM. Does that work for you?',
+  'Yes, perfect! Do I need to bring any documents?',
+  'Just your I D. See you Thursday!',
+  'Thank you so much. Goodbye!'
+];
+
+function playSeq(lines){
+  window.speechSynthesis.cancel();
+  let i=0;
+  function next(){
+    if(i>=lines.length)return;
+    const u=new SpeechSynthesisUtterance(lines[i]);
+    u.lang='en-US';
+    u.rate=.84;
+    const v=getAmericanVoice();
+    if(v)u.voice=v;
+    u.onend=()=>{i++;setTimeout(next,520)};
+    window.speechSynthesis.speak(u);
+  }
+  next();
+}
+
+/* ─── TABS ─── */
+function showTab(id,btn){
+  document.querySelectorAll('.tc').forEach(el=>el.classList.remove('on'));
+  document.querySelectorAll('.tb').forEach(el=>el.classList.remove('on'));
+  document.getElementById('tc-'+id).classList.add('on');
+  btn.classList.add('on');
+}
+
+/* ─── LISTENING / READING QUESTIONS ─── */
+function ansQ(id,btn,ok){
+  const card=document.getElementById(id);
+  if(card.dataset.done)return;
+  card.dataset.done='1';
+  card.querySelectorAll('.qo').forEach(b=>b.disabled=true);
+  btn.classList.add(ok?'ok':'no');
+}
+
+/* ─── QUIZ ─── */
+let qScore=0;
+function ansQZ(id,btn,ok){
+  const card=document.getElementById(id);
+  if(card.dataset.done)return;
+  card.dataset.done='1';
+  card.querySelectorAll('.qzo').forEach(b=>b.disabled=true);
+  btn.classList.add(ok?'ok':'no');
+  if(ok)qScore++;
+}
+function showScore(){
+  const box=document.getElementById('sbox');
+  box.classList.add('on');
+  document.getElementById('snum').textContent=qScore+'/5';
+  const m=document.getElementById('smsg');
+  if(qScore===5)m.textContent='🏆 ¡Perfecto! ¡Dominan el vocabulario de la vida diaria!';
+  else if(qScore>=3)m.textContent='🌟 ¡Muy bien! Están progresando rápido.';
+  else m.textContent='💪 ¡Buen comienzo! Repasa el vocabulario y vuelve a intentarlo.';
+}
+
+/* ─── WORD CHIPS ─── */
+const chipMap={};
+function useChip(chip,word){
+  if(chip.classList.contains('used'))return;
+  const inputs=document.querySelectorAll('#wb1~.fsent .fi');
+  for(let inp of inputs){
+    if(!inp.value){
+      inp.value=word;
+      inp.classList.remove('ok','no');
+      chip.classList.add('used');
+      return;
+    }
+  }
+}
+
+/* ─── FILL IN THE BLANK (CLASS) ─── */
+function checkFill(ids,msgId){
+  let correct=0;
+  ids.forEach(id=>{
+    const inp=document.getElementById(id);
+    if(!inp)return;
+    const val=inp.value.trim().toLowerCase();
+    const ans=(inp.dataset.ans||'').toLowerCase();
+    inp.classList.remove('ok','no');
+    if(val===ans){inp.classList.add('ok');correct++;}
+    else if(val){inp.classList.add('no');}
+  });
+  const msg=document.getElementById(msgId);
+  const total=ids.length;
+  if(correct===total){msg.style.color='var(--lime)';msg.textContent='🎉 ¡Perfecto! '+correct+'/'+total;}
+  else{msg.style.color='var(--yel)';msg.textContent='✨ '+correct+'/'+total+' correctas — ¡sigue intentando!';}
+}
+function resetFill(ids,bankId,msgId){
+  ids.forEach(id=>{
+    const inp=document.getElementById(id);
+    if(inp){inp.value='';inp.classList.remove('ok','no');}
+  });
+  document.querySelectorAll('#'+bankId+' .wchip').forEach(c=>c.classList.remove('used'));
+  const msg=document.getElementById(msgId);
+  if(msg)msg.textContent='';
+}
+
+/* ─── NAV ACTIVE ─── */
+const navLinks=document.querySelectorAll('.nav-a');
+const sections=document.querySelectorAll('section[id]');
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      navLinks.forEach(a=>{
+        a.classList.remove('on');
+        if(a.getAttribute('href')==='#'+e.target.id)a.classList.add('on');
+      });
+    }
+  });
+},{threshold:.22});
+sections.forEach(s=>obs.observe(s));
+</script>
+</body>
+</html>
